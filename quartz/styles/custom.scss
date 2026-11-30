@@ -5,6 +5,11 @@ html {
   scroll-padding-top: var(--header-offset, 4.5rem);
 }
 
+em,
+i {
+  letter-spacing: 0.02em;
+}
+
 // A centered reading column, with site-wide navigation above it.
 .page {
   max-width: 1000px;
