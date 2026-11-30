@@ -2,6 +2,7 @@
 @use "./variables.scss" as *;
 
 html {
+  font-size: 106.25%;
   scroll-padding-top: var(--header-offset, 4.5rem);
 }
 

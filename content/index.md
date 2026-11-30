@@ -47,7 +47,7 @@ Right now, I'm interested in *model-based reinforcement learning and state abstr
 
 <div class="publication-entry">
   <p class="publication-title"><strong>AMBI: Anytime Model-Based π-Improvement</strong></p>
-  <p class="publication-authors"><strong>Richard Gao</strong>, Shane Parr, <a href="https://cs.brown.edu/people/gdk/">George Konidaris</a></p>
+  <p class="publication-authors"><strong>Richard Gao</strong>, <a href="https://sparr.io/">Shane Parr</a>, <a href="https://cs.brown.edu/people/gdk/">George Konidaris</a></p>
   <p class="publication-venue"><em>arXiv preprint</em>, 2026</p>
   <p class="publication-links" aria-label="Paper resources"><a href="https://arxiv.org/abs/2611.37844" target="_blank" rel="noopener noreferrer">arXiv</a> / <a href="https://arxiv.org/pdf/2611.37844" target="_blank" rel="noopener noreferrer">pdf</a> / <span>code (coming soon)</span> / <a href="https://arxiv.org/bibtex/2611.37844" target="_blank" rel="noopener noreferrer">bibtex</a></p>
 </div>
